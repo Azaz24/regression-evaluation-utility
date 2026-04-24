@@ -22,5 +22,5 @@ Predictions : [2.1, 4.1, 6.1, 8.1, 10.1]
 MSE         : ~0.028  
 R² Score    : ~0.996  
 
-## Author
-Your Name
+## 🚀 Author
+Azaz Ahmed
